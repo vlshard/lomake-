@@ -1,0 +1,74 @@
+/* Sivun yleinen ulkoasu */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #d6a2a2;
+    margin: 20px;
+}
+
+/* Otsikko */
+h1 {
+    text-align: center;
+}
+
+/* Lomake */
+form {
+    max-width: 800px;
+    margin: auto;
+    padding: 25px;
+    background-color: rgb(238, 86, 134);
+    border-radius: 10px;
+}
+
+/* Vain varsinaiset kenttien otsikot */
+label.muoto {
+    display: inline-block;
+    width: 160px;
+    text-align: right;
+    margin-right: 10px;
+    vertical-align: top;
+}
+
+/* Kentät */
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+    width: 300px;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+/* Radio- ja checkbox-painikkeet */
+input[type="radio"],
+input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* Viestikenttä */
+textarea {
+    height: 100px;
+}
+
+/* Painikkeet */
+input[type="submit"],
+input[type="reset"] {
+    width: auto;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+/* Mobiili */
+@media screen and (max-width: 600px) {
+
+    label.muoto {
+        display: block;
+        width: auto;
+        text-align: left;
+    }
+
+    input:not([type="radio"]):not([type="checkbox"]),
+    select,
+    textarea {
+        width: 100%;
+    }
+}
